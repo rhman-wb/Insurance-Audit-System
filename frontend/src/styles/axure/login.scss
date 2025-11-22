@@ -1,0 +1,167 @@
+/* 登录界面 Axure 样式 - 使用 Design Tokens */
+@use '../tokens/index.scss' as *;
+
+/* 页面背景 */
+.login-page-bg {
+    background-color: rgba(1, 92, 242, 1);
+    background-image: url('@/assets/login/background.png');
+    background-position: right bottom;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 登录面板容器 - u8 */
+.login-panel {
+    width: 840px;
+    height: 600px;
+    background-color: $color-bg-card;
+    box-shadow: $shadow-md;
+    position: relative;
+}
+
+/* 左侧插图区域 - u21 */
+.login-illustration {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 420px;
+    height: 600px;
+}
+
+.login-illustration img {
+    width: 420px;
+    height: 600px;
+    display: block;
+}
+
+/* 右侧表单区域 */
+.login-form-area {
+    position: absolute;
+    left: 420px;
+    top: 0px;
+    width: 420px;
+    height: 600px;
+}
+
+/* 系统标题 - u19 */
+.login-title {
+    position: absolute;
+    left: 0px;
+    top: 176px;
+    width: 420px;
+    height: 75px;
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-xxxl;
+    color: $color-text-primary;
+    line-height: $line-height-title;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 用户名输入框容器 - u24 */
+.login-input-username {
+    position: absolute;
+    left: 60px;
+    top: 287px;
+    width: 300px;
+    height: $height-input;
+}
+
+/* 密码输入框容器 - u26 */
+.login-input-password {
+    position: absolute;
+    left: 60px;
+    top: 367px;
+    width: 300px;
+    height: $height-input;
+}
+
+/* 输入框基础样式 */
+.login-input-field {
+    width: 300px;
+    height: $height-input;
+    background-color: $color-bg-input;
+    border: 1px solid $color-border-input;
+    border-radius: $border-radius-md;
+    font-family: $font-family-primary;
+    font-weight: $font-weight-normal;
+    font-size: $font-size-md;
+    color: $color-text-primary;
+    padding: 0 $spacing-md 0 45px;
+    box-sizing: border-box;
+}
+
+.login-input-field::placeholder {
+    color: $color-text-disabled;
+    font-family: $font-family-primary;
+    font-weight: $font-weight-medium;
+    font-size: $font-size-md;
+}
+
+.login-input-field:focus {
+    outline: none;
+    border-color: $color-border-input-focus;
+}
+
+/* 输入框图标 */
+.login-input-icon {
+    position: absolute;
+    left: $spacing-md;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: $font-size-lg;
+    color: $color-text-secondary;
+}
+
+/* 登录按钮 - u10 */
+.login-button {
+    position: absolute;
+    left: 60px;
+    top: 447px;
+    width: 300px;
+    height: $height-input;
+    background-color: $color-primary;
+    border: none;
+    border-radius: $border-radius-md;
+    font-family: $font-family-primary;
+    font-weight: $font-weight-normal;
+    font-size: $font-size-lg;
+    color: $color-text-white;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.login-button:hover {
+    opacity: 0.8;
+}
+
+.login-button:active {
+    opacity: 1;
+}
+
+/* 版权信息 - u4 */
+.login-copyright {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 100px;
+    font-family: $font-family-primary;
+    font-weight: $font-weight-medium;
+    font-size: $font-size-xs;
+    color: $color-text-disabled;
+    line-height: $line-height-relaxed;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}

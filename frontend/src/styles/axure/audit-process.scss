@@ -1,0 +1,170 @@
+/* Audit Process Axure Styles - Using Design Tokens */
+@use '../tokens/index.scss' as *;
+
+.audit-process-page {
+    padding: $spacing-lg;
+    background-color: $color-bg-page;
+    min-height: calc(100vh - $height-header);
+}
+
+/* Header */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-xl;
+}
+
+.page-title {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-lg;
+    color: $color-text-primary;
+}
+
+/* Steps */
+.steps-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+    position: relative;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 600px;
+        height: 2px;
+        background-color: $color-border;
+        z-index: 0;
+    }
+}
+
+.step-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    background-color: $color-bg-page;
+    padding: 0 20px;
+    margin: 0 80px;
+
+    .step-circle {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background-color: $color-border;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        margin-bottom: $spacing-sm;
+
+        &.active {
+            background-color: $color-primary;
+        }
+
+        &.completed {
+            background-color: $color-success;
+        }
+    }
+
+    .step-label {
+        font-size: $font-size-sm;
+        color: $color-text-secondary;
+
+        &.active {
+            color: $color-text-primary;
+            font-weight: bold;
+        }
+    }
+}
+
+/* Process Content */
+.process-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-xl;
+    margin-top: 60px;
+}
+
+.stats-cards {
+    display: flex;
+    gap: 40px;
+}
+
+.stat-card {
+    background: $color-bg-card;
+    border: 1px solid $color-border;
+    border-radius: $border-radius-sm;
+    padding: 40px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: $spacing-md;
+
+    .stat-icon {
+        font-size: 48px;
+
+        &.success {
+            color: $color-success;
+        }
+
+        &.warning {
+            color: $color-warning;
+        }
+    }
+
+    .stat-title {
+        font-weight: bold;
+        font-size: $font-size-md;
+        color: $color-text-primary;
+    }
+
+    .stat-value {
+        font-size: 24px;
+        color: $color-primary;
+        font-weight: bold;
+    }
+}
+
+/* Action Buttons */
+.action-buttons {
+    display: flex;
+    gap: $spacing-md;
+    margin-top: $spacing-lg;
+
+    button {
+        padding: 10px 30px;
+        border-radius: $border-radius-sm;
+        cursor: pointer;
+        font-size: $font-size-sm;
+        transition: all 0.2s;
+
+        &.btn-primary {
+            background-color: $color-primary;
+            color: white;
+            border: none;
+
+            &:hover {
+                opacity: 0.9;
+            }
+        }
+
+        &.btn-default {
+            background-color: white;
+            border: 1px solid $color-border;
+            color: $color-text-primary;
+
+            &:hover {
+                background-color: #f5f5f5;
+            }
+        }
+    }
+}

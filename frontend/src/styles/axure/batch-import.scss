@@ -1,0 +1,193 @@
+/* Batch Import Axure Styles - Using Design Tokens */
+@use '../tokens/index.scss' as *;
+
+.batch-import-page {
+    padding: $spacing-lg;
+    background-color: $color-bg-page;
+    min-height: calc(100vh - $height-header);
+}
+
+/* Header */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-xl;
+}
+
+.page-title {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-lg;
+    color: $color-text-primary;
+}
+
+.btn-next {
+    padding: 8px 24px;
+    background-color: $color-primary;
+    color: white;
+    border: none;
+    border-radius: $border-radius-sm;
+    cursor: pointer;
+    font-size: $font-size-md;
+
+    &:hover {
+        opacity: 0.9;
+    }
+
+    &:disabled {
+        background-color: $color-text-placeholder;
+        cursor: not-allowed;
+    }
+}
+
+/* Steps */
+.steps-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+    position: relative;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 600px;
+        height: 2px;
+        background-color: $color-border;
+        z-index: 0;
+    }
+}
+
+.step-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    background-color: $color-bg-page;
+    padding: 0 20px;
+    margin: 0 80px;
+
+    .step-circle {
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        background-color: $color-border;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        margin-bottom: $spacing-sm;
+
+        &.active {
+            background-color: $color-primary;
+        }
+    }
+
+    .step-label {
+        font-size: $font-size-sm;
+        color: $color-text-secondary;
+
+        &.active {
+            color: $color-text-primary;
+            font-weight: bold;
+        }
+    }
+}
+
+/* Content Cards */
+.content-card {
+    background: $color-bg-card;
+    border: 1px solid $color-border;
+    padding: 40px;
+    margin-bottom: $spacing-lg;
+    display: flex;
+    align-items: flex-start;
+    gap: $spacing-xl;
+}
+
+.card-icon {
+    font-size: 48px;
+    color: $color-primary;
+}
+
+.card-info {
+    flex: 1;
+
+    .card-title {
+        font-family: $font-family-bold;
+        font-weight: $font-weight-bold;
+        font-size: $font-size-md;
+        color: $color-text-primary;
+        margin-bottom: $spacing-sm;
+    }
+
+    .card-desc {
+        font-size: $font-size-sm;
+        color: $color-text-secondary;
+        margin-bottom: $spacing-md;
+        line-height: 1.5;
+    }
+
+    .card-action {
+        color: $color-primary;
+        cursor: pointer;
+        font-size: $font-size-sm;
+        text-decoration: underline;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+}
+
+/* Upload State */
+.upload-file-info {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+    margin-top: $spacing-sm;
+    font-size: $font-size-sm;
+    color: $color-text-secondary;
+
+    .remove-icon {
+        cursor: pointer;
+        color: $color-text-placeholder;
+
+        &:hover {
+            color: $color-danger;
+        }
+    }
+}
+
+/* Password Section */
+.password-section {
+    margin-top: $spacing-xl;
+    padding: $spacing-lg;
+    background-color: #f9f9f9;
+    border-radius: $border-radius-sm;
+
+    .password-label {
+        font-weight: bold;
+        margin-bottom: $spacing-sm;
+        display: block;
+    }
+
+    .password-input {
+        width: 300px;
+        height: 32px;
+        border: 1px solid $color-border-input;
+        border-radius: $border-radius-sm;
+        padding: 0 $spacing-sm;
+    }
+
+    .password-hint {
+        font-size: $font-size-xs;
+        color: $color-text-secondary;
+        margin-top: $spacing-xs;
+    }
+}

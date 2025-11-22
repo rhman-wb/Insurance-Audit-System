@@ -1,0 +1,101 @@
+/* 颜色系统 - 从 Axure 原型提取 */
+
+/* 主色 */
+$color-primary: rgba(0, 121, 254, 1);
+$color-primary-hover: rgba(0, 121, 254, 0.8);
+$color-primary-active: rgba(0, 121, 254, 1);
+
+/* 背景色 */
+$color-bg-page: rgba(245, 245, 245, 1);
+$color-bg-card: rgba(255, 255, 255, 1);
+$color-bg-header: rgba(0, 21, 41, 1);
+$color-bg-input: rgba(255, 255, 255, 1);
+
+/* 文字颜色 */
+$color-text-primary: #333333;
+$color-text-secondary: #999999;
+$color-text-disabled: #CCCCCC;
+$color-text-white: #FFFFFF;
+$color-text-link: #0000FF;
+$color-text-dark: #1E1E1E;
+$color-text-placeholder: #CCCCCC;
+
+/* 边框颜色 */
+$color-border: rgba(233, 233, 233, 1);
+$color-border-light: rgba(228, 228, 228, 1);
+$color-border-input: rgba(221, 221, 221, 1);
+$color-border-input-focus: rgba(0, 121, 254, 1);
+
+/* 汇总卡片颜色 */
+$color-card-blue: rgba(88, 163, 247, 1);
+$color-card-yellow: rgba(254, 192, 61, 1);
+$color-card-light-blue: rgba(82, 193, 245, 1);
+$color-card-red: rgba(251, 98, 96, 1);
+
+/* 导航颜色 */
+$color-nav-active: #F7F7F7;
+$color-nav-inactive: rgba(255, 255, 255, 0.647058823529412);
+
+/* 状态颜色 */
+$color-success: #52c41a;
+$color-error: #f5222d;
+$color-danger: $color-error;
+$color-warning: #faad14;
+$color-info: #1890ff;
+/* 颜色系统 - 从 Axure 原型提取 */
+
+/* 主色 */
+$color-primary: rgba(0, 121, 254, 1);
+$color-primary-hover: rgba(0, 121, 254, 0.8);
+$color-primary-active: rgba(0, 121, 254, 1);
+
+/* 背景色 */
+$color-bg-page: rgba(245, 245, 245, 1);
+$color-bg-card: rgba(255, 255, 255, 1);
+$color-bg-header: rgba(0, 21, 41, 1);
+$color-bg-input: rgba(255, 255, 255, 1);
+
+/* 文字颜色 */
+$color-text-primary: #333333;
+$color-text-secondary: #999999;
+$color-text-disabled: #CCCCCC;
+$color-text-white: #FFFFFF;
+$color-text-link: #0000FF;
+$color-text-dark: #1E1E1E;
+$color-text-placeholder: #CCCCCC;
+
+/* 边框颜色 */
+$color-border: rgba(233, 233, 233, 1);
+$color-border-light: rgba(228, 228, 228, 1);
+$color-border-input: rgba(221, 221, 221, 1);
+$color-border-input-focus: rgba(0, 121, 254, 1);
+
+/* 汇总卡片颜色 */
+$color-card-blue: rgba(88, 163, 247, 1);
+$color-card-yellow: rgba(254, 192, 61, 1);
+$color-card-light-blue: rgba(82, 193, 245, 1);
+$color-card-red: rgba(251, 98, 96, 1);
+
+/* 导航颜色 */
+$color-nav-active: #F7F7F7;
+$color-nav-inactive: rgba(255, 255, 255, 0.647058823529412);
+
+/* 状态颜色 */
+$color-success: #52c41a;
+$color-error: #f5222d;
+$color-danger: $color-error;
+$color-warning: #faad14;
+$color-info: #1890ff;
+
+/* 表格颜色 */
+$color-table-header-bg: #f2f2f2;
+$color-table-header-text: #333333;
+$color-table-row-hover: #f5f7fa;
+
+/* 蓝色标记条 */
+$color-blue-mark: rgba(0, 121, 254, 1);
+$color-blue-mark-alt: rgba(51, 153, 255, 1);
+
+/* 浅色变体 */
+$color-primary-light: rgba(0, 121, 254, 0.1);
+$color-success-light: rgba(82, 196, 26, 0.1);

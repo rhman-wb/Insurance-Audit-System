@@ -1,0 +1,36 @@
+/* Design Tokens 汇总 */
+
+@forward './colors.scss';
+@forward './typography.scss';
+@forward './spacing.scss';
+
+@use './colors.scss' as *;
+@use './typography.scss' as *;
+@use './spacing.scss' as *;
+
+/* CSS 变量导出 - 用于在 Vue 组件中使用 */
+:root {
+    /* 颜色 */
+    --color-primary: #{$color-primary};
+    --color-bg-page: #{$color-bg-page};
+    --color-bg-card: #{$color-bg-card};
+    --color-text-primary: #{$color-text-primary};
+    --color-text-secondary: #{$color-text-secondary};
+    --color-border: #{$color-border};
+
+    /* 字体 */
+    --font-family-primary: #{$font-family-primary};
+    --font-family-bold: #{$font-family-bold};
+    --font-size-sm: #{$font-size-sm};
+    --font-size-md: #{$font-size-md};
+
+    /* 间距 */
+    --spacing-sm: #{$spacing-sm};
+    --spacing-md: #{$spacing-md};
+    --spacing-lg: #{$spacing-lg};
+
+    /* 组件尺寸 */
+    --height-button: #{$height-button};
+    --height-input: #{$height-input};
+    --card-border-radius: #{$card-border-radius};
+}

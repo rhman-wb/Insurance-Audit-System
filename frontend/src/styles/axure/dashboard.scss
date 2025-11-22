@@ -1,0 +1,142 @@
+/* Dashboard 主页面 Axure 样式 - 使用 Design Tokens */
+@use '../tokens/index.scss' as *;
+
+/* 底部汇总容器 - u63 */
+.axure-summary-section {
+    width: 100%;
+    max-width: $width-max-content;
+    background-color: $color-bg-card;
+    border: 1px solid $color-border;
+    margin: 20px auto 0;
+    padding: 20px 42px 30px;
+    position: relative;
+}
+
+/* 汇总区域标题和标签行 */
+.axure-summary-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid $color-border-light;
+    padding-bottom: 10px;
+}
+
+/* 汇总区域标题 - u87 */
+.axure-summary-title {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+}
+
+/* 蓝色标记条 */
+.axure-blue-bar {
+    width: $blue-mark-width;
+    height: $blue-mark-height;
+    background-color: $color-blue-mark-alt;
+}
+
+/* 标题文字 */
+.axure-title-text {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-md;
+    color: $color-text-dark;
+}
+
+/* 时间标签 */
+.axure-time-tabs {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.axure-time-tab {
+    font-family: $font-family-primary;
+    font-weight: $font-weight-normal;
+    color: $color-text-secondary;
+    cursor: pointer;
+    font-size: $font-size-sm;
+    padding-bottom: 10px;
+    position: relative;
+    top: 11px;
+    /* Align with border bottom */
+}
+
+.axure-time-tab.active {
+    color: $color-primary;
+    border-bottom: 2px solid $color-primary;
+    font-weight: $font-weight-bold;
+}
+
+/* 卡片容器 - 使用 flex 布局 */
+.axure-cards-container {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+/* 汇总卡片基础样式 */
+.axure-stat-card {
+    position: relative;
+    flex: 1;
+    height: 120px;
+    border-radius: $card-border-radius;
+    font-family: $font-family-bold;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    overflow: hidden;
+    color: $color-text-white;
+}
+
+.axure-stat-card-1 {
+    background-color: $color-card-blue;
+}
+
+.axure-stat-card-2 {
+    background-color: $color-card-yellow;
+}
+
+.axure-stat-card-3 {
+    background-color: $color-card-light-blue;
+}
+
+.axure-stat-card-4 {
+    background-color: $color-card-red;
+}
+
+/* 卡片图标 */
+.axure-card-icon {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    right: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.8;
+    object-fit: contain;
+}
+
+/* 卡片内容 */
+.axure-card-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.axure-card-count {
+    font-size: 36px;
+    line-height: 1.2;
+    font-weight: $font-weight-bold;
+    margin-bottom: 5px;
+}
+
+.axure-card-label {
+    font-size: 14px;
+    font-weight: $font-weight-normal;
+    opacity: 0.9;
+}

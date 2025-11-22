@@ -1,0 +1,67 @@
+/* 全局样式入口 */
+
+/* 1. Design Tokens */
+@use './tokens/index.scss' as *;
+
+/* 2. 基础样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: $font-family-primary;
+    font-size: $font-size-sm;
+    color: $color-text-primary;
+    background-color: $color-bg-page;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* 3. Tailwind 基础层 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 4. 通用工具类 */
+.flex {
+    display: flex;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.gap-2 {
+    gap: 8px;
+}
+
+.gap-4 {
+    gap: 16px;
+}
+
+.mb-4 {
+    margin-bottom: 16px;
+}
+
+.p-5 {
+    padding: 20px;
+}
+
+/* 5. Element Plus 样式覆盖 */
+.el-button {
+    font-family: $font-family-primary;
+}
+
+.el-input__inner {
+    font-family: $font-family-primary;
+}
+
+.el-table {
+    font-family: $font-family-primary;
+}

@@ -1,0 +1,160 @@
+/* Requirement Details Axure Styles - Using Design Tokens */
+@use '../tokens/index.scss' as *;
+
+.requirement-details-page {
+    padding: $spacing-lg;
+    background-color: $color-bg-page;
+    min-height: calc(100vh - $height-header);
+}
+
+/* Header Section */
+.details-header {
+    background: $color-bg-card;
+    padding: $spacing-lg;
+    border: 1px solid $color-border;
+    margin-bottom: $spacing-lg;
+    position: relative;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: $spacing-md;
+}
+
+.project-title {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: 20px;
+    color: $color-text-primary;
+    max-width: 80%;
+}
+
+.header-actions {
+    display: flex;
+    gap: $spacing-md;
+}
+
+.action-btn {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 6px 12px;
+    border: 1px solid $color-border;
+    border-radius: $border-radius-sm;
+    background: white;
+    color: $color-text-secondary;
+    cursor: pointer;
+    font-size: $font-size-sm;
+
+    &:hover {
+        background-color: #f5f5f5;
+    }
+
+    .el-icon {
+        font-size: 14px;
+    }
+}
+
+.header-meta {
+    display: flex;
+    align-items: center;
+    gap: $spacing-xl;
+    color: $color-text-secondary;
+    font-size: $font-size-sm;
+
+    .meta-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+}
+
+/* Info Section */
+.info-section {
+    background: $color-bg-card;
+    padding: $spacing-lg;
+    border: 1px solid $color-border;
+    margin-bottom: $spacing-lg;
+}
+
+.info-row {
+    margin-bottom: $spacing-md;
+    display: flex;
+
+    .label {
+        font-weight: bold;
+        width: 100px;
+        color: $color-text-primary;
+    }
+
+    .value {
+        color: $color-text-secondary;
+    }
+}
+
+/* Attachment List */
+.attachment-list {
+    background: $color-bg-card;
+    padding: $spacing-lg;
+    border: 1px solid $color-border;
+}
+
+.section-title {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-md;
+    color: $color-text-primary;
+    margin-bottom: $spacing-lg;
+    padding-left: $spacing-sm;
+    border-left: 4px solid $color-primary;
+}
+
+.attachment-table {
+    width: 100%;
+
+    th {
+        text-align: left;
+        padding: $spacing-md;
+        background-color: #f2f2f2;
+        color: $color-text-primary;
+        font-weight: bold;
+        font-size: $font-size-sm;
+    }
+
+    td {
+        padding: $spacing-md;
+        border-bottom: 1px solid $color-border;
+        color: $color-text-secondary;
+        font-size: $font-size-sm;
+        vertical-align: top;
+    }
+}
+
+.file-name-cell {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+
+    .file-icon {
+        color: $color-text-secondary;
+    }
+}
+
+.action-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $spacing-md;
+
+    .link {
+        color: $color-primary;
+        text-decoration: underline;
+        cursor: pointer;
+        font-size: $font-size-xs;
+
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+}

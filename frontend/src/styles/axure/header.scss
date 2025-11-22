@@ -1,0 +1,126 @@
+/* Header 样式 - 使用 Design Tokens */
+@use '../tokens/index.scss' as *;
+
+/* Header 容器 - u41 */
+.axure-header {
+    width: 100%;
+    height: $height-header;
+    background-color: $color-bg-header;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.axure-header-content {
+    max-width: $width-max-content;
+    margin: 0 auto;
+    height: 100%;
+    position: relative;
+}
+
+/* 系统标题 */
+.axure-system-title {
+    position: absolute;
+    left: $spacing-lg;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-xxl;
+    color: $color-text-white;
+}
+
+/* 导航项 */
+.axure-nav-item {
+    position: absolute;
+    width: 113px;
+    height: $height-header;
+    background-color: rgba(255, 255, 255, 0);
+    font-family: $font-family-regular;
+    font-weight: $font-weight-normal;
+    font-size: $font-size-sm;
+    color: $color-nav-inactive;
+    text-align: center;
+    line-height: $height-header;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.axure-nav-item.active {
+    color: $color-nav-active;
+}
+
+.axure-nav-item:hover {
+    color: $color-nav-active;
+}
+
+/* 导航项位置 */
+.axure-nav-item-home {
+    left: 314px;
+}
+
+.axure-nav-item-product {
+    left: 427px;
+}
+
+.axure-nav-item-rule {
+    left: 541px;
+}
+
+.axure-nav-item-settings {
+    left: 193px;
+}
+
+/* 用户信息区域 */
+.axure-user-info {
+    position: absolute;
+    right: 0px;
+    top: 0px;
+    width: 51px;
+    height: $height-header;
+    font-family: $font-family-regular;
+    font-weight: $font-weight-normal;
+    font-size: $font-size-sm;
+    color: rgba(255, 255, 255, 0.447058823529412);
+    line-height: $height-header;
+    text-align: center;
+}
+
+/* 用户头像 */
+.axure-user-avatar {
+    position: absolute;
+    right: 123px;
+    top: 16px;
+    width: $icon-size-xl;
+    height: $icon-size-xl;
+    background-color: rgba(255, 255, 255, 0.458823529411765);
+    border-radius: $border-radius-circle;
+    font-size: $font-size-lg;
+    color: $color-text-white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 通知图标 */
+.axure-notification-icon {
+    position: absolute;
+    right: 240px;
+    top: 24px;
+    width: $icon-size-md;
+    height: $icon-size-md;
+    cursor: pointer;
+}
+
+/* 帮助图标 */
+.axure-help-icon {
+    position: absolute;
+    right: 200px;
+    top: 24px;
+    width: 13px;
+    height: $icon-size-md;
+    cursor: pointer;
+}

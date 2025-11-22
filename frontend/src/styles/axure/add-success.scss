@@ -1,0 +1,106 @@
+/* Add Success Axure Styles - Using Design Tokens */
+@use '../tokens/index.scss' as *;
+
+.add-success-page {
+    padding: $spacing-lg;
+    background-color: $color-bg-page;
+    min-height: calc(100vh - $height-header);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-card {
+    background: $color-bg-card;
+    border: 1px solid $color-border;
+    padding: 60px;
+    width: 720px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.success-icon-container {
+    margin-bottom: $spacing-lg;
+
+    .success-icon {
+        font-size: 64px;
+        color: $color-success;
+    }
+}
+
+.success-title {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: 24px;
+    color: $color-text-primary;
+    margin-bottom: $spacing-xl;
+}
+
+.project-info {
+    background-color: #f9f9f9;
+    padding: $spacing-lg;
+    border-radius: $border-radius-sm;
+    margin-bottom: $spacing-xl;
+    text-align: left;
+}
+
+.project-name {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-lg;
+    color: $color-text-primary;
+    margin-bottom: $spacing-md;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    color: $color-text-secondary;
+    font-size: $font-size-sm;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: $spacing-md;
+}
+
+.btn-action {
+    padding: 8px 24px;
+    border-radius: $border-radius-sm;
+    cursor: pointer;
+    font-size: $font-size-md;
+    transition: all 0.3s;
+
+    &.primary {
+        background-color: $color-primary;
+        color: white;
+        border: none;
+
+        &:hover {
+            opacity: 0.9;
+        }
+    }
+
+    &.secondary {
+        background-color: white;
+        color: $color-text-primary;
+        border: 1px solid $color-border;
+
+        &:hover {
+            background-color: #f5f5f5;
+        }
+    }
+}
+
+.document-link {
+    margin-top: $spacing-xl;
+    text-align: left;
+
+    a {
+        color: $color-primary;
+        text-decoration: underline;
+        font-size: $font-size-sm;
+        cursor: pointer;
+    }
+}

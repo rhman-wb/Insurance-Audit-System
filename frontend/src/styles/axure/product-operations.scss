@@ -1,0 +1,227 @@
+/* Product Operations Axure Styles - Strict 1:1 Replication */
+@use '../tokens/index.scss' as *;
+
+.product-operations-page {
+    padding: 20px;
+    background-color: #F5F5F5;
+    min-height: 100vh;
+    font-family: 'Microsoft YaHei', sans-serif;
+}
+
+/* Header Section */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+    .header-left {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .back-btn {
+            color: #0079FE;
+            cursor: pointer;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+
+        .page-title {
+            font-family: 'Microsoft YaHei Bold', 'Microsoft YaHei';
+            font-weight: 700;
+            font-size: 20px;
+            color: #333333;
+        }
+    }
+
+    .header-right {
+        display: flex;
+        gap: 10px;
+    }
+}
+
+/* Product Info Section */
+.product-info-section {
+    background: #FFFFFF;
+    border: 1px solid #E9E9E9;
+    padding: 20px;
+    margin-bottom: 20px;
+
+    .section-header {
+        font-family: 'Microsoft YaHei Bold', 'Microsoft YaHei';
+        font-weight: 700;
+        font-size: 16px;
+        color: #333333;
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #E9E9E9;
+    }
+
+    .info-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px 40px;
+
+        .info-item {
+            display: flex;
+            font-size: 13px;
+
+            .label {
+                font-weight: 700;
+                color: #333333;
+                width: 100px;
+                text-align: right;
+                margin-right: 10px;
+                flex-shrink: 0;
+            }
+
+            .value {
+                color: #666666;
+                flex: 1;
+                word-break: break-all;
+            }
+
+            &.full-width {
+                grid-column: span 3;
+            }
+        }
+    }
+}
+
+/* Operations Section */
+.operations-section {
+    background: #FFFFFF;
+    border: 1px solid #E9E9E9;
+    padding: 20px;
+
+    .section-header {
+        font-family: 'Microsoft YaHei Bold', 'Microsoft YaHei';
+        font-weight: 700;
+        font-size: 16px;
+        color: #333333;
+        margin-bottom: 20px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #E9E9E9;
+    }
+
+    .operations-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+
+        .operation-btn {
+            height: 80px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: #F9F9F9;
+            border: 1px solid #E9E9E9;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+
+            .icon {
+                font-size: 24px;
+                color: #0079FE;
+            }
+
+            .text {
+                font-size: 14px;
+                color: #333333;
+            }
+
+            &:hover {
+                background: #F0F0F0;
+                border-color: #0079FE;
+            }
+
+            &.disabled {
+                opacity: 0.5;
+                cursor: not-allowed;
+
+                &:hover {
+                    background: #F9F9F9;
+                    border-color: #E9E9E9;
+                }
+            }
+        }
+    }
+}
+
+/* Status Badge */
+.status-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 2px;
+    font-size: 12px;
+
+    &.draft {
+        background: #FFF3E0;
+        color: #F59A23;
+    }
+
+    &.submitted {
+        background: #E3F2FD;
+        color: #0079FE;
+    }
+
+    &.approved {
+        background: #E8F5E9;
+        color: #67C23A;
+    }
+
+    &.rejected {
+        background: #FFEBEE;
+        color: #D9001B;
+    }
+}
+
+/* Custom Button Styles */
+.axure-btn {
+    height: 32px;
+    padding: 0 20px;
+    border-radius: 2px;
+    font-size: 14px;
+
+    &.primary {
+        background-color: #0079FE;
+        border-color: #0079FE;
+        color: white;
+
+        &:hover {
+            background-color: #3399FF;
+            border-color: #3399FF;
+        }
+    }
+
+    &.default {
+        background-color: #FFFFFF;
+        border-color: #D7D7D7;
+        color: #666666;
+
+        &:hover {
+            background-color: #F2F2F2;
+            border-color: #D7D7D7;
+        }
+    }
+
+    &.danger {
+        background-color: #D9001B;
+        border-color: #D9001B;
+        color: white;
+
+        &:hover {
+            background-color: #FF1A3A;
+            border-color: #FF1A3A;
+        }
+    }
+}

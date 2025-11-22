@@ -1,0 +1,57 @@
+/* 间距和尺寸系统 - 从 Axure 原型提取 */
+
+/* 间距 */
+$spacing-xs: 5px;
+$spacing-sm: 10px;
+$spacing-md: 15px;
+$spacing-lg: 20px;
+$spacing-xl: 30px;
+$spacing-xxl: 42px;
+
+/* 组件高度 */
+$height-button: 35px;
+$height-button-large: 50px;
+$height-input: 50px;
+$height-input-small: 32px;
+$height-header: 64px;
+$height-table-row: 50px;
+$height-table-header: 45px;
+
+/* 组件宽度 */
+$width-sidebar: 200px;
+$width-card: 363px;
+$width-container: 1601px;
+$width-max-content: 1706px;
+
+/* 卡片尺寸 */
+$card-width: 363px;
+$card-height: 120px;
+$card-border-radius: 10px;
+
+/* 圆角 */
+$border-radius-none: 0px;
+$border-radius-sm: 2px;
+$border-radius-md: 3px;
+$border-radius-lg: 4px;
+$border-radius-xl: 10px;
+$border-radius-circle: 50%;
+
+/* 边框宽度 */
+$border-width-thin: 1px;
+$border-width-medium: 2px;
+$border-width-thick: 4px;
+
+/* 阴影 */
+$shadow-sm: 0px 2px 6px rgba(0, 0, 0, 0.05);
+$shadow-md: 0px 0px 10px rgba(0, 0, 0, 0.349019607843137);
+$shadow-lg: 0px 4px 12px rgba(0, 0, 0, 0.15);
+
+/* 图标尺寸 */
+$icon-size-sm: 14px;
+$icon-size-md: 16px;
+$icon-size-lg: 18px;
+$icon-size-xl: 32px;
+
+/* 蓝色标记条 */
+$blue-mark-width: 4px;
+$blue-mark-height: 18px;

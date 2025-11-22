@@ -1,0 +1,278 @@
+/* Rule List Axure 样式 - 使用 Design Tokens */
+@use '../tokens/index.scss' as *;
+
+/* 页面容器 */
+.rule-list-page {
+    padding: $spacing-lg;
+    background-color: $color-bg-page;
+    min-height: calc(100vh - $height-header);
+}
+
+/* 页面标题区域 */
+.page-header {
+    background: $color-bg-card;
+    padding: $spacing-md $spacing-lg;
+    border: 1px solid $color-border;
+    margin-bottom: $spacing-lg;
+}
+
+.title-bar {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+}
+
+.blue-mark {
+    width: $blue-mark-width;
+    height: $blue-mark-height;
+    background-color: $color-blue-mark;
+}
+
+.page-title {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-md;
+    color: $color-text-secondary;
+}
+
+/* 筛选查询区域 */
+.filter-section {
+    background: $color-bg-card;
+    border: 1px solid $color-border;
+    padding: $spacing-lg;
+    margin-bottom: $spacing-lg;
+}
+
+.filter-title {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-md;
+    margin-bottom: $spacing-md;
+}
+
+.filter-row {
+    display: flex;
+    gap: $spacing-lg;
+    margin-bottom: $spacing-md;
+}
+
+.filter-item {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+}
+
+.filter-label {
+    font-family: $font-family-primary;
+    font-size: $font-size-sm;
+    color: $color-text-primary;
+    white-space: nowrap;
+}
+
+.filter-select {
+    width: 180px;
+    height: $height-button;
+}
+
+.filter-input {
+    width: 480px;
+    height: $height-button;
+}
+
+/* 已选条件标签 */
+.selected-filters {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+    margin-top: $spacing-md;
+}
+
+.selected-label {
+    font-family: $font-family-primary;
+    font-weight: $font-weight-medium;
+    font-size: $font-size-sm;
+}
+
+.filter-tag {
+    background-color: rgba(255, 255, 255, 0);
+    border: 1px solid $color-primary;
+    border-radius: 40px;
+    padding: 4px $spacing-sm;
+    font-size: $font-size-xs;
+    color: $color-primary;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-xs;
+}
+
+.filter-tag:hover {
+    opacity: 0.8;
+}
+
+.clear-all {
+    font-family: $font-family-primary;
+    font-size: $font-size-xs;
+    color: $color-text-secondary;
+    cursor: pointer;
+    border-radius: $border-radius-lg;
+}
+
+/* 主内容卡片 */
+.main-card {
+    background: $color-bg-card;
+    border: 1px solid $color-border;
+    padding: $spacing-lg;
+    min-height: calc(100vh - 400px);
+}
+
+/* 工具栏 */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: $spacing-lg;
+}
+
+.toolbar-title {
+    font-family: $font-family-bold;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-md;
+}
+
+.action-buttons {
+    display: flex;
+    gap: $spacing-sm;
+}
+
+.action-btn {
+    font-family: $font-family-primary;
+    font-size: $font-size-sm;
+    padding: 8px $spacing-md;
+    height: $height-button;
+    border-radius: $border-radius-md;
+    color: $color-text-secondary;
+    border: 1px solid $color-border-light;
+    background: $color-bg-card;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-xs;
+}
+
+.action-btn:hover {
+    background-color: #f2f2f2;
+}
+
+.action-btn-primary {
+    background-color: $color-primary;
+    color: $color-text-white;
+    border: none;
+}
+
+.action-btn-primary:hover {
+    opacity: 0.8;
+}
+
+/* 表格样式 */
+.rule-table :deep(.el-table__header-wrapper) th {
+    background-color: $color-table-header-bg !important;
+    color: $color-table-header-text !important;
+    font-weight: $font-weight-bold !important;
+    font-family: $font-family-bold !important;
+    height: $height-table-header !important;
+}
+
+.rule-table :deep(.el-table__body-wrapper) td {
+    height: $height-table-row !important;
+    font-family: $font-family-primary !important;
+    font-size: $font-size-xs !important;
+    color: $color-text-primary !important;
+}
+
+.rule-name-cell {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+}
+
+.rule-icon {
+    width: 14px;
+    height: 16px;
+}
+
+.rule-name {
+    font-family: $font-family-primary;
+    font-size: $font-size-xs;
+    color: $color-text-primary;
+}
+
+.action-links {
+    display: flex;
+    gap: $spacing-md;
+}
+
+.link {
+    color: $color-text-link;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: $font-size-xs;
+}
+
+/* 分页 */
+.pagination-container {
+    margin-top: $spacing-lg;
+    display: flex;
+    justify-content: center;
+}
+
+:deep(.el-pagination.is-background .el-pager li) {
+    background-color: $color-bg-card;
+    border: 1px solid $color-border-light;
+    color: $color-text-secondary;
+    border-radius: $border-radius-md;
+    font-weight: $font-weight-normal;
+    min-width: $height-button;
+    height: $height-button;
+    line-height: 33px;
+}
+
+:deep(.el-pagination.is-background .el-pager li.is-active) {
+    background-color: $color-primary;
+    border-color: $color-primary;
+    color: $color-text-white;
+}
+
+:deep(.el-pagination.is-background .btn-prev),
+:deep(.el-pagination.is-background .btn-next) {
+    background-color: $color-bg-card;
+    border: 1px solid $color-border-light;
+    color: $color-text-secondary;
+    border-radius: $border-radius-md;
+    min-width: $height-button;
+    height: $height-button;
+}
+
+/* Element Plus Select 样式覆盖 */
+:deep(.el-select) {
+    width: 180px;
+}
+
+:deep(.el-select .el-input__inner) {
+    height: $height-button;
+    line-height: $height-button;
+    font-family: $font-family-primary;
+    font-size: $font-size-sm;
+}
+
+:deep(.el-input__inner) {
+    height: $height-button;
+    line-height: $height-button;
+    font-family: $font-family-primary;
+    font-size: $font-size-sm;
+    border-color: $color-border-input;
+}
+
+:deep(.el-input__inner:focus) {
+    border-color: $color-border-input-focus;
+}

@@ -1,0 +1,27 @@
+/* 字体系统 - 从 Axure 原型提取 */
+
+/* 字体家族 */
+$font-family-primary: '微软雅黑', 'Microsoft YaHei', sans-serif;
+$font-family-bold: '微软雅黑 Bold', '微软雅黑 Regular', '微软雅黑';
+$font-family-regular: 'Microsoft YaHei Regular', 'Microsoft YaHei';
+
+/* 字体大小 */
+$font-size-xs: 12px;
+$font-size-sm: 14px;
+$font-size-md: 16px;
+$font-size-lg: 18px;
+$font-size-xl: 20px;
+$font-size-xxl: 28px;
+$font-size-xxxl: 32px;
+
+/* 字重 */
+$font-weight-normal: 400;
+$font-weight-medium: 410;
+$font-weight-bold: 700;
+
+/* 行高 */
+$line-height-tight: 20px;
+$line-height-normal: 22px;
+$line-height-relaxed: 24px;
+$line-height-loose: 32px;
+$line-height-title: 48px;
